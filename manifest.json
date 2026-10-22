@@ -1,0 +1,10 @@
+{
+    "id": "custom_deck",
+    "name": "Custom Decks",
+    "author": ["Ashley"],
+    "description": "adds decks",
+    "prefix": "cd",
+    "main_file": "main.lua",
+    "version": "0.1.0",
+    "priority": 0
+}
